@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="BackendCodeEditorMiscSettings">
+    <option name="/Default/Housekeeping/FeatureSuggestion/FeatureSuggestionManager/DisabledSuggesters/=SwitchToGoToActionSuggester/@EntryIndexedValue" value="true" type="bool" />
+    <option name="/Default/Housekeeping/GlobalSettingsUpgraded/IsUpgraded/@EntryValue" value="true" type="bool" />
+    <option name="/Default/RiderDebugger/RiderRestoreDecompile/RestoreDecompileSetting/@EntryValue" value="false" type="bool" />
+  </component>
+  <component name="CMakeProjectFlavorService">
+    <option name="flavorId" value="CMakePlainProjectFlavor" />
+  </component>
+  <component name="CMakeSettings">
+    <configurations>
+      <configuration PROFILE_NAME="Debug" ENABLED="true" CONFIG_NAME="Debug" />
+    </configurations>
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="d7d86ba5-827b-4eb1-8404-bf82526db13b" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/800.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/editor.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/800 code/1598A.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/800 code/2091B.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/800 code/2091B.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/800 code/2091B.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/800 exe/158A.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/800 exe/1598A.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/800 exe/1703B.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/800 exe/1703B.o" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/800 exe/1722C.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/800 exe/1722C.o" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/800 exe/1760C.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/800 exe/1760C.o" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/800 exe/1807D.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/800 exe/2126B.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/800 exe/2126B.o" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/800 exe/2133A.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/800 exe/2133A.o" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/800 exe/2148A.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/800 exe/2148B.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/800 exe/231A.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/800 exe/263A.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/800 exe/263A.o" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/800 exe/282A.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/800 exe/282A.o" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/800 exe/4A.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/800 exe/50A.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/800 exe/71A.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/800 exe/71A.o" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ClangdSettings">
+    <option name="formatViaClangd" value="false" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../.." />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 3
+}</component>
+  <component name="ProjectId" id="33kLQLESRjeIVXdLid7HRBKfRfG" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="1" id="Add" />
+  </component>
+  <component name="ProjectStatusUIService">{
+  &quot;uiKindId&quot;: &quot;Widget&quot;
+}</component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ASKED_SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;C/C++ File.2031A.cpp (1).executor&quot;: &quot;Run&quot;,
+    &quot;C/C++ File.2031A.cpp.executor&quot;: &quot;Run&quot;,
+    &quot;C/C++ File.2091B.cpp.executor&quot;: &quot;Run&quot;,
+    &quot;C/C++ File.2106B.cpp.executor&quot;: &quot;Run&quot;,
+    &quot;C/C++ File.2166B.cpp.executor&quot;: &quot;Run&quot;,
+    &quot;C/C++ File.2169A.cpp.executor&quot;: &quot;Run&quot;,
+    &quot;C/C++ File.2175B.cpp.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.RadMigrateCodeStyle&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.readMode.enableVisualFormatting&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;cf.first.check.clang-format&quot;: &quot;false&quot;,
+    &quot;cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/user/CPP/CPP/codeforces/800&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\user\CPP\CPP\codeforces\900" />
+      <recent name="C:\Users\user\CPP\CPP\codeforces\" />
+      <recent name="C:\Users\user\CPP\CPP\codeforces\800\800 code" />
+      <recent name="C:\Users\user\CPP\CPP\codeforces\800\800 exe" />
+    </key>
+  </component>
+  <component name="RunManager" selected="C/C++ File.2106B.cpp">
+    <configuration name="2031A.cpp (1)" type="CppFileRunConfiguration" factoryName="CppFileRunConfiguration" temporary="true" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="800" TARGET_NAME="2031A.cpp" CONFIG_NAME="2031A.cpp">
+      <option name="sourceFile" value="2031A.cpp" />
+      <method v="2">
+        <option name="com.jetbrains.cidr.cpp.runfile.CppFileBuildBeforeRunTaskProvider$BasicBuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="2106B.cpp" type="CppFileRunConfiguration" factoryName="CppFileRunConfiguration" temporary="true" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="800" TARGET_NAME="2106B.cpp" CONFIG_NAME="2106B.cpp">
+      <option name="sourceFile" value="2106B.cpp" />
+      <method v="2">
+        <option name="com.jetbrains.cidr.cpp.runfile.CppFileBuildBeforeRunTaskProvider$BasicBuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="2166B.cpp" type="CppFileRunConfiguration" factoryName="CppFileRunConfiguration" temporary="true" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="800" TARGET_NAME="2166B.cpp" CONFIG_NAME="2166B.cpp">
+      <option name="sourceFile" value="2166B.cpp" />
+      <method v="2">
+        <option name="com.jetbrains.cidr.cpp.runfile.CppFileBuildBeforeRunTaskProvider$BasicBuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="2169A.cpp" type="CppFileRunConfiguration" factoryName="CppFileRunConfiguration" temporary="true" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="800" TARGET_NAME="2169A.cpp" CONFIG_NAME="2169A.cpp">
+      <option name="sourceFile" value="2169A.cpp" />
+      <method v="2">
+        <option name="com.jetbrains.cidr.cpp.runfile.CppFileBuildBeforeRunTaskProvider$BasicBuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="2175B.cpp" type="CppFileRunConfiguration" factoryName="CppFileRunConfiguration" temporary="true" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="800" TARGET_NAME="2175B.cpp" CONFIG_NAME="2175B.cpp">
+      <option name="sourceFile" value="2175B.cpp" />
+      <method v="2">
+        <option name="com.jetbrains.cidr.cpp.runfile.CppFileBuildBeforeRunTaskProvider$BasicBuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="C/C++ File.2106B.cpp" />
+        <item itemvalue="C/C++ File.2166B.cpp" />
+        <item itemvalue="C/C++ File.2169A.cpp" />
+        <item itemvalue="C/C++ File.2031A.cpp (1)" />
+        <item itemvalue="C/C++ File.2175B.cpp" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="d7d86ba5-827b-4eb1-8404-bf82526db13b" name="Changes" comment="" />
+      <created>1759856107180</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1759856107180</updated>
+      <workItem from="1759856109343" duration="2037000" />
+      <workItem from="1759937415966" duration="1495000" />
+      <workItem from="1759942616687" duration="4065000" />
+      <workItem from="1760096453978" duration="506000" />
+      <workItem from="1760097757693" duration="321000" />
+      <workItem from="1760361846863" duration="1712000" />
+      <workItem from="1766098417933" duration="1493000" />
+      <workItem from="1766349456639" duration="7368000" />
+      <workItem from="1766706802902" duration="4236000" />
+      <workItem from="1766788338902" duration="102000" />
+      <workItem from="1766789481011" duration="16000" />
+      <workItem from="1766791377066" duration="74000" />
+      <workItem from="1766791457948" duration="14000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
